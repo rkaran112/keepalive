@@ -1,0 +1,10 @@
+# Render free web services. Each one spins down after 15 idle minutes, and every
+# minute it is awake counts against the account's 750 free instance hours a month.
+# Static sites (cacheopt-frontend, resume-tailor-frontend) never sleep, so they are not here.
+# One URL per line. Lines starting with # are skipped.
+https://relay-7b2o.onrender.com
+https://kashit.onrender.com
+https://tandem-0k8i.onrender.com
+https://cacheopt-api.onrender.com/api/health
+# /api/stats reads the database, which also stops Supabase pausing the project.
+https://hostel-splitwise-api-igfk.onrender.com/api/stats
